@@ -52,7 +52,7 @@ export default function LandingPage() {
         className="pointer-events-none fixed inset-0 z-0 flex items-center justify-center select-none bg-center bg-no-repeat w-full h-full min-h-[100dvh]"
         style={{
           backgroundImage: "url('/bg-job-utsob-transparent.png')",
-          backgroundSize: "clamp(540px, 88vw, 1200px)",
+          backgroundSize: "clamp(680px, max(115vw, 82vh), 1300px)",
           backgroundPosition: "center center",
           opacity: 0.5,
         }}
