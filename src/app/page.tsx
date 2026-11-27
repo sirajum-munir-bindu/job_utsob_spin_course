@@ -48,10 +48,12 @@ export default function LandingPage() {
     <main className="relative min-h-screen bg-slate-50 text-slate-900 flex flex-col justify-between overflow-x-hidden">
       {/* Big Centered Transparent Background Image with 50% Opacity */}
       <div
-        className="pointer-events-none fixed inset-0 z-0 flex items-center justify-center select-none bg-center bg-no-repeat"
+        aria-hidden="true"
+        className="pointer-events-none fixed inset-0 z-0 flex items-center justify-center select-none bg-center bg-no-repeat w-full h-full min-h-[100dvh]"
         style={{
           backgroundImage: "url('/bg-job-utsob-transparent.png')",
-          backgroundSize: "min(98vw, 1250px)",
+          backgroundSize: "clamp(540px, 88vw, 1200px)",
+          backgroundPosition: "center center",
           opacity: 0.5,
         }}
       />
@@ -90,7 +92,7 @@ export default function LandingPage() {
             ref={wheelSectionRef}
             className="w-full flex flex-col items-center justify-center py-2 animate-in fade-in slide-in-from-bottom-6 duration-500"
           >
-            <div className="w-full max-w-2xl rounded-3xl bg-white p-6 sm:p-10 shadow-2xl shadow-slate-200 border border-slate-200">
+            <div className="w-full max-w-2xl rounded-3xl bg-white/90 backdrop-blur-md p-6 sm:p-10 shadow-2xl shadow-slate-200 border border-slate-200/90">
               <SpinWheel
                 participant={participant}
                 onSpinComplete={handleSpinComplete}

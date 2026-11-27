@@ -76,7 +76,7 @@ export default function RegistrationForm({ onSuccess }: RegistrationFormProps) {
 
   return (
     <div className="mx-auto w-full max-w-md">
-      <div className="relative overflow-hidden rounded-3xl bg-white p-6 sm:p-8 shadow-xl shadow-slate-200/80 border border-slate-200">
+      <div className="relative overflow-hidden rounded-3xl bg-white/90 backdrop-blur-md p-6 sm:p-8 shadow-xl shadow-slate-200/80 border border-slate-200/90">
         {/* Decorative Top Accent */}
         <div className="absolute top-0 left-0 right-0 h-2 bg-gradient-to-r from-[#00A3E8] via-[#EE2726] to-[#0047BA]" />
 
