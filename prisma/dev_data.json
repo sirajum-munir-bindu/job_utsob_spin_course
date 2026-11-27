@@ -1,0 +1,24 @@
+{
+  "participants": [
+    {
+      "id": "cuid_1795812774071_k9mz2",
+      "fullName": "bindu",
+      "email": "bindu@diu.eud.bd",
+      "phone": "01794537099",
+      "discountPercentage": 5,
+      "hasSpun": true,
+      "createdAt": "2026-11-27T20:52:54.071Z",
+      "spunAt": "2026-11-27T20:53:00.952Z"
+    }
+  ],
+  "adminUsers": [
+    {
+      "id": "admin_default_01",
+      "email": "admin@coursewheel.com",
+      "passwordHash": "$2a$10$Mn53NsrpeTpmHkeUbc/zCue/pQv8F3xh.PczbcB1P8y7VqwNP0ntm",
+      "name": "Super Administrator",
+      "createdAt": "2026-11-27T20:13:04.069Z",
+      "updatedAt": "2026-11-27T20:13:04.069Z"
+    }
+  ]
+}

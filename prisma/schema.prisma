@@ -1,0 +1,36 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Participant {
+  id                 String    @id @default(cuid())
+  fullName           String
+  email              String    @unique
+  phone              String
+  discountPercentage Int?
+  hasSpun            Boolean   @default(false)
+  createdAt          DateTime  @default(now())
+  spunAt             DateTime?
+
+  @@index([email])
+  @@index([phone])
+  @@index([hasSpun])
+  @@index([createdAt])
+  @@map("participants")
+}
+
+model AdminUser {
+  id           String   @id @default(cuid())
+  email        String   @unique
+  passwordHash String
+  name         String
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  @@map("admin_users")
+}
